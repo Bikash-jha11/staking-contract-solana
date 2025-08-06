@@ -7,10 +7,11 @@ Extract the zip file in your project's directory and run:
 
 
 1. Install dependencies
+   
 yarn
 
 
-2. To build 
+3. To build 
 
 anchor build
 
